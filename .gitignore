@@ -1,0 +1,27 @@
+# Pro-only content (available on Gumroad)
+templates/claude-md/data-scientist.md
+templates/claude-md/devops-engineer.md
+templates/claude-md/indie-hacker.md
+templates/claude-md/team-lead.md
+templates/rules/security-policy.md
+templates/rules/review-checklist.md
+templates/skills/
+templates/hooks/
+
+# Guides (Pro)
+guides/customization.md
+guides/mcp-setup.md
+
+# Original README (Pro/sales)
+CHANGELOG.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
